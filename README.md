@@ -134,8 +134,10 @@ Through this project, I learned how to:
 
 ## 👤 Author
 
-**A.B.N.S Rishik**
+**Devansh Yadav**
+
 First-Year B.Tech (Artificial Intelligence) Student
+
 SRM Institute of Science and Technology, Ramapuram Campus
 
 📍 Chennai, India
